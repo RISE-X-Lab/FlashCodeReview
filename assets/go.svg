@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="23" role="img" aria-label="Go 1.23+">
+  <title>Go 1.23+</title>
+  <rect width="82" height="23" rx="4" fill="#007992"/>
+  <path fill="#394657" d="M4 0H32v23H4Q0 23 0 19V4Q0 0 4 0"/>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" fill="white" text-anchor="middle">
+    <text x="16" y="16">Go</text>
+    <text x="57" y="16">1.23+</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+providers:
+  deepseek:
+    api_key_env: DEEPSEEK_API_KEY
+    base_url: https://api.deepseek.com/v1
+
+judge:
+  deepseek_flash:
+    provider: deepseek
+    model: deepseek-flash

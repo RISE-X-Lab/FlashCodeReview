@@ -1,0 +1,25 @@
+This repository includes selected resources and code from OpenCodeReview.
+Copyright 2026 alibaba/open-code-review Contributors.
+Source revision: https://github.com/alibaba/open-code-review/tree/445ad9dea3057346986197385858a1a281253cc9
+License: Apache License, Version 2.0, included in this directory.
+
+Ported to remove OCR agent, session, tool and configuration dependencies:
+
+- internal/config/allowlist to internal/ocrfiles, with the Go package renamed.
+- The directory and ignore-pattern rules from internal/diff/git.go to
+  internal/ocrfiles/ignore.go, with ignore text read from the reviewed commit.
+- Selected code from internal/agent/{agent,grouping,evidence_group}.go,
+  internal/diff/{hunk,resolver}.go and the evidence-first V2 snapshot's
+  internal/reviewtask/{evidence_context,evidence_review}.go to review/v2.
+  The port uses typed Git reads and its own provider and report interfaces.
+- The line-window and byte cap behavior from internal/tool/file_read.go
+  and filereader.go to internal/repository/source_window.go.
+- Grouping and review-filter prompts from internal/config/template/prompts
+  and system_rules.json and rule_docs from internal/config/rules to
+  review/v2/assets. The embedded rule text retains its upstream content.
+- The CL100K vocabulary from internal/llm/bpe_data to review/v2/assets.
+  The original file is published by OpenAI at
+  https://openaipublic.blob.core.windows.net/encodings/cl100k_base.tiktoken.
+
+The CL100K regex in review/v2/tokens.go comes from tiktoken-go v0.1.8.
+Its MIT license is included in third_party/tiktoken-go.

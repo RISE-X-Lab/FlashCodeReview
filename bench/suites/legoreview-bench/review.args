@@ -1,0 +1,9 @@
+--dataset=data/legoreview-bench
+--split=test
+--count=75
+--method=fcr
+--model=deepseek-flash
+--base-url=https://api.deepseek.com/v1
+--jobs=4
+--concurrency=6
+--follow-up-batches=1

@@ -1,0 +1,19 @@
+dataset,method,f1_pct,precision_pct,recall_pct,seconds_per_pr,tokens_per_pr_k
+AACR-Bench v2,Claude Code,23.30,20.74,26.58,159.53,4038.3
+AACR-Bench v2,Codex,16.42,34.16,10.81,79.17,852.4
+AACR-Bench v2,GitHub Copilot CLI,16.99,29.44,11.94,74.31,1304.1
+AACR-Bench v2,OpenCodeReview,28.81,30.44,27.34,110.40,1943.1
+AACR-Bench v2,FlashCodeReview (w/ SA),31.03,31.10,30.96,15.04,89.2
+AACR-Bench v2,FlashCodeReview,33.02,36.28,30.30,15.38,56.3
+SWE-PRBench,Claude Code,47.90,50.50,62.60,74.43,2428.4
+SWE-PRBench,Codex,40.30,56.90,39.20,58.18,730.1
+SWE-PRBench,GitHub Copilot CLI,20.90,32.20,20.90,41.75,733.7
+SWE-PRBench,OpenCodeReview,41.30,49.40,51.00,55.06,1573.4
+SWE-PRBench,FlashCodeReview (w/ SA),48.20,52.80,62.20,8.84,75.2
+SWE-PRBench,FlashCodeReview,46.80,56.50,54.70,7.83,46.3
+LegoReview-Bench,Claude Code,32.78,45.54,35.90,92.27,910.7
+LegoReview-Bench,Codex,38.80,50.92,40.52,41.02,820.0
+LegoReview-Bench,GitHub Copilot CLI,44.90,52.88,45.34,210.82,925.3
+LegoReview-Bench,OpenCodeReview,45.49,47.41,49.57,39.03,1922.9
+LegoReview-Bench,FlashCodeReview (w/ SA),45.59,45.09,59.69,13.00,102.8
+LegoReview-Bench,FlashCodeReview,45.53,45.75,54.78,10.56,60.5

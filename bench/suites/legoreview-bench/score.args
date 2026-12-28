@@ -1,0 +1,3 @@
+--official=data/legoreview-official
+--judge-model=deepseek-flash
+--jobs=36

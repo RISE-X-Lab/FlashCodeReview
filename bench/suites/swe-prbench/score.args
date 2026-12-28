@@ -1,0 +1,4 @@
+--official=data/swe-prbench-official
+--model-config=bench/swe_prbench_judge.example.yaml
+--judge-model=deepseek_flash
+--jobs=2

@@ -1,0 +1,16 @@
+model,method,f1_pct,precision_pct,recall_pct,seconds_per_pr,tokens_per_pr_k
+DeepSeek-V4.1-Flash,OpenCodeReview,28.81,30.44,27.34,110.40,1943.1
+DeepSeek-V4.1-Flash,FlashCodeReview (w/ SA),31.03,31.10,30.96,15.04,89.2
+DeepSeek-V4.1-Flash,FlashCodeReview,33.02,36.28,30.30,15.38,56.3
+Claude Sonnet 5.5,OpenCodeReview,30.00,29.50,30.60,237.87,962.3
+Claude Sonnet 5.5,FlashCodeReview (w/ SA),31.70,36.40,28.00,96.80,168.9
+Claude Sonnet 5.5,FlashCodeReview,29.60,39.00,23.90,47.95,97.5
+Qwen4-Max,OpenCodeReview,26.40,20.40,37.30,261.05,2641.0
+Qwen4-Max,FlashCodeReview (w/ SA),26.40,27.80,25.10,63.15,121.8
+Qwen4-Max,FlashCodeReview,25.10,34.10,19.90,45.80,73.6
+GPT-6.3 Astra,OpenCodeReview,23.50,19.70,29.10,66.45,291.4
+GPT-6.3 Astra,FlashCodeReview (w/ SA),24.10,23.60,24.60,38.12,117.6
+GPT-6.3 Astra,FlashCodeReview,23.70,25.00,22.50,33.59,68.2
+Kimi K3.1 Pro,OpenCodeReview,22.40,27.40,18.90,127.52,304.3
+Kimi K3.1 Pro,FlashCodeReview (w/ SA),23.70,35.30,17.80,88.43,82.8
+Kimi K3.1 Pro,FlashCodeReview,22.60,36.20,16.40,80.44,51.0
