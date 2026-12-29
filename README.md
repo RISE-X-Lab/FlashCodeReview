@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-    <img src="assets/header-light.png" width="920" alt="FlashCodeReview: Efficient Code Review with Breadth-First Reasoning">
+    <img src="assets/header-light.png" width="920" alt="FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning">
   </picture>
 </p>
 
@@ -27,12 +27,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/flashcodereview-method-dark.png">
-    <img src="assets/flashcodereview-method.png" width="1120" alt="FlashCodeReview (w/ SA) groups changed files by feature, collects shared evidence, runs two agents in parallel and combines verified findings into one PR report.">
+    <img src="assets/flashcodereview-method.png" width="1120" alt="From depth-first to breadth-first reasoning. In FlashCodeReview (w/ SA), the General Agent and Scenario Agent review the same evidence in parallel for each change group. Verified findings are merged into one PR report.">
   </picture>
 </p>
 
 1. **File grouping and initial evidence.** FlashCodeReview groups changed files by feature and reviews the groups in parallel. Each group starts with its diff, the code around each edit, and relevant definitions, uses and tests.
-2. **Parallel reasoning.** The **General Agent** checks for logic errors and unmet requirements. In the configuration shown above, the **Scenario Agent (SA)** compares behavior before and after the change while holding the caller, input and preconditions fixed.
+2. **Breadth-first reasoning over shared evidence.** The **General Agent** checks for logic errors and unmet requirements. In the configuration shown above, the **Scenario Agent (SA)** compares behavior before and after the change while holding the caller, input and preconditions fixed.
 3. **Follow-up retrieval.** If evidence is missing, each agent can request one batch of up to six parallel Git reads per group and reassess its findings.
 4. **PR-level synthesis.** FlashCodeReview pools findings across groups, checks for missed issues, verifies claims against the source and merges duplicates that share a root cause and fix.
 
