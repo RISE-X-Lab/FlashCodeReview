@@ -6,16 +6,19 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.45092"><img src="assets/arxiv.svg" alt="arXiv 2612.45092"></a>
   <a href="go.mod"><img src="assets/go.svg" alt="Go 1.23 or later"></a>
   <a href="review/v2/postprocess"><img src="assets/python.svg" alt="Python 3.10 or later"></a>
   <a href="docs/go-api.md"><img src="assets/api.svg" alt="Chat Completions API"></a>
 </p>
 <p align="center">
+  <a href="https://arxiv.org/pdf/2612.45092">Paper (PDF)</a> &nbsp;·&nbsp;
   <a href="#method">Method</a> &nbsp;·&nbsp;
   <a href="#results">Results</a> &nbsp;·&nbsp;
   <a href="#reproduction">Reproduction</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="docs/go-api.md">Go API</a>
+  <a href="docs/go-api.md">Go API</a> &nbsp;·&nbsp;
+  <a href="#citation">Citation</a>
 </p>
 
 **FlashCodeReview** uses breadth-first reasoning for code review. It gathers the diff and its relevant dependencies before the General Agent starts reviewing. **FlashCodeReview (w/ SA)** adds a Scenario Agent that examines the same evidence in parallel to find regressions.
@@ -148,6 +151,23 @@ python3 -m compileall -q bench review/v2/postprocess tools
 ```
 
 </details>
+
+## Citation
+
+If you use FlashCodeReview in your research, please cite [our paper](https://arxiv.org/abs/2612.45092).
+
+```bibtex
+@misc{he2026flashcodereviewefficientagenticcode,
+  title         = {{FlashCodeReview}: Efficient Agentic Code Review with Breadth-First Reasoning},
+  author        = {Xuning He and Zibin Feng and Qingyuan Shi and Anping Su and
+                   Binghuan Wang and Yu Wu and Xue Jiang and Yihong Dong},
+  year          = {2026},
+  eprint        = {2612.45092},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.45092}
+}
+```
 
 ## Acknowledgments
 
